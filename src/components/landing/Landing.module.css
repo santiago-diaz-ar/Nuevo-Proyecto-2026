@@ -1,0 +1,47 @@
+.cuerpo{
+   border: 3px solid blue;
+   padding: 10rem;
+}
+.titulo{
+       padding: 2rem;
+       font-size: 1rem;
+       font-weight: bold; 
+       font-style: italic;
+       animation: creceYdisminuye 7s infinite;
+       color: rgb(202, 202, 249);
+}
+.desarrollo{
+    padding: 2rem;
+    padding-bottom: 5rem;
+    font-style: italic;
+}
+.boton{
+    font-style: italic;
+}
+
+@keyframes creceYdisminuye {
+  0% {
+    font-size: 1rem;
+  }
+  50% {
+    font-size: 2rem;
+  }
+  100% {
+    font-size: 1rem;
+  }
+}
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
